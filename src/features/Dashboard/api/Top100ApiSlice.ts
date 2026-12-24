@@ -18,7 +18,7 @@ export const top100Api = createApi({
       }
     >({
       query: (params) => ({
-        url: "api/stats",
+        url: "stats",
         params: params,
       }),
     }),

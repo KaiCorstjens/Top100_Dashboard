@@ -20,4 +20,5 @@ export const SponsorsContainer = styled.div`
 export const SponsorsImage = styled.img`
   max-height: 200px;
   object-fit: contain;
+  max-width: 400px;
 `;

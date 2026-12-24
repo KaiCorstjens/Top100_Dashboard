@@ -11,7 +11,7 @@ const popellProfile: Profile = {
   interval: 500,
   showChat: false,
   showStats: true,
-  showVoters: false,
+  showVoters: true,
   showSponsors: true,
   showPoster: true,
 };
